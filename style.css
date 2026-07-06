@@ -33,7 +33,12 @@ body{
 
     font-family:"Press Start 2P", monospace;
 
-    font-size:28px;
+    font-size: clamp(16px, 5vw, 28px);
+
+    white-space: nowrap;
+
+    max-width:90vw;
+text-align:center;
 
     cursor:pointer;
 
@@ -44,6 +49,7 @@ body{
     opacity:0;
 
     animation:intro 1.2s cubic-bezier(.22,1,.36,1) .4s forwards;
+
 
 }
 
